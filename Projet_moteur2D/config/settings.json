@@ -1,0 +1,76 @@
+{
+    "projects": {
+        "45366728-5A9D-48CF-6738-48F445072469": {
+            "config-debug": {
+                "additionalDependencies": ["SDL2.lib", "SDL2main.lib", "SDL2_image.lib"],
+                "additionalIncludeDirectories": ["../../lib/SDL2/include"],
+              "additionalLibraryDirectories":  ["../../lib/SDL2/lib/x64/"],
+                "preprocessorDefinitions": []
+            },
+          "config-release": {
+            "additionalDependencies": [ "SDL2.lib", "SDL2main.lib", "SDL2_image.lib" ],
+            "additionalIncludeDirectories": [ "../../lib/SDL2/include" ],
+            "additionalLibraryDirectories": [ "../../lib/SDL2/lib/x64" ],
+            "preprocessorDefinitions": []
+          },
+            "dependencies": [],
+            "dependents": [],
+            "name": "lib2D",
+            "property-lib": true,
+            "property-pch": false,
+            "property-vcpkg": false,
+            "property-window": false
+        },
+      "457404E4-0879-42C2-64C1-6C642C084B27": {
+        "config-debug": {
+          "additionalDependencies": [ "SDL2.lib", "SDL2main.lib", "SDL2_image.lib" ],
+          "additionalIncludeDirectories": [ "../../lib/SDL2/include" ],
+          "additionalLibraryDirectories": [ "../../lib/SDL2/lib/x64" ],
+          "preprocessorDefinitions": []
+        },
+        "config-release": {
+          "additionalDependencies": [ "SDL2.lib", "SDL2main.lib", "SDL2_image.lib" ],
+          "additionalIncludeDirectories": [ "../../lib/SDL2/include" ],
+          "additionalLibraryDirectories": [ "../../lib/SDL2/lib/x64" ],
+          "preprocessorDefinitions": []
+        },
+        "dependencies": [ "45366728-5A9D-48CF-6738-48F445072469" ],
+        "dependents": [],
+        "name": "engine2D",
+        "property-lib": true,
+        "property-pch": false,
+        "property-vcpkg": false,
+        "property-window": false
+      },
+        "6A544B24-654E-72ED-3FEA-18D82A144F3B": {
+          "config-debug": {
+            "additionalDependencies": [ "SDL2.lib", "SDL2main.lib", "SDL2_image.lib" ],
+            "additionalIncludeDirectories": [ "../../lib/SDL2/include" ],
+            "additionalLibraryDirectories": [ "../../lib/SDL2/lib/x64"],
+            "preprocessorDefinitions": []
+          },
+          "config-release": {
+            "additionalDependencies": [ "SDL2.lib", "SDL2main.lib", "SDL2_image.lib" ],
+            "additionalIncludeDirectories": [ "../../lib/SDL2/include" ],
+            "additionalLibraryDirectories": [ "../../lib/SDL2/lib/x64"],
+            "preprocessorDefinitions": []
+          },
+          "dependencies": [ "457404E4-0879-42C2-64C1-6C642C084B27" ],
+            "dependents": [],
+            "name": "Game",
+            "property-lib": false,
+            "property-pch": false,
+            "property-vcpkg": false,
+            "property-window": false
+        }
+    },
+    "projects_name_to_guid": {
+        "Game": "6A544B24-654E-72ED-3FEA-18D82A144F3B",
+        "engine2D": "457404E4-0879-42C2-64C1-6C642C084B27",
+        "lib2D": "45366728-5A9D-48CF-6738-48F445072469"
+    },
+    "solution_guid": "43B50CD0-3059-7520-54D8-36FA2A6269B3",
+    "solution_name": "Game",
+    "startup_project": "",
+    "version": "2.0"
+}
